@@ -20,7 +20,7 @@
   "author": "Your Name",
   "license": "MIT",
   "dependencies": {
-    "mariadb": "^2.5.3"
+    "mariadb": "^3.5.3"
   },
   "devDependencies": {
     "typescript": "^4.3.5",
